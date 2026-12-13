@@ -1,9 +1,10 @@
 ! Personal Whitelist (Cleaned, Homogenized, and Sorted)
-! Last Updated: 2025-09-01 21:58:53 GMT
+! Last Updated: 2026-12-13 14:57:40 GMT
 
 0.client-channel.google.com
 1drv.com
 2.android.pool.ntp.org
+65efa6cd-a7bb-4161-896b-64e2ec5fdf88-ws.nperf.com
 accounts.google.com
 akamaihd.net
 akamaitechnologies.com
@@ -133,6 +134,7 @@ github.com
 github.io
 google.com
 googleapis.com
+googletagmanager.com
 googleusercontent.com
 googlevideo.com
 graph-fallback.facebook.com
@@ -201,7 +203,9 @@ node.plexapp.com
 nordaccount.com
 nordcdn.com
 nordvpn.com
+nos.pt
 notify.xboxlive.com
+nperf.com
 npr-news.streaming.adswizz.com
 ns1.dropbox.com
 ns2.dropbox.com
@@ -219,6 +223,7 @@ officeclient.microsoft.com
 om.cbsi.com
 onedrive.live.com
 outlook.live.com
+p.typekit.net
 photos.google.com
 pings.conviva.com
 placehold.it
@@ -240,8 +245,10 @@ qcc.qualcomm.com
 r3.o.lencr.org
 raw.githubusercontent.com
 redirector.googlevideo.com
+region1.google-analytics.com
 res.cloudinary.com
 router.asus.com
+rum.battle.net
 s.gateway.messenger.live.com
 s.marketwatch.com
 s.youtube.com
@@ -258,6 +265,7 @@ secure.avangate.com
 secure.brightcove.com
 secure.surveymonkey.com
 self.events.data.microsoft.com
+sentry.nperf.com
 service.asuscloud.com
 services.sonarr.tv
 skyhook.sonarr.tv
@@ -273,6 +281,7 @@ t.me
 t0.ssl.ak.dynamic.tiles.virtualearth.net
 t0.ssl.ak.tiles.virtualearth.net
 tawk.to
+tb-cdn.st
 td.telegram.org
 tdesktop.com
 tedcdn.com
@@ -311,6 +320,7 @@ win10.ipv6.microsoft.com
 wl.spotify.com
 wp.com
 ws.audioscrobbler.com
+ws.nperf.com
 xbox.ipv6.microsoft.com
 xboxexperiencesprod.experimentation.xboxlive.com
 xflight.xboxlive.com
@@ -333,12 +343,3 @@ zws4-1.web.telegram.org
 zws4.web.telegram.org
 zws5-1.web.telegram.org
 zws5.web.telegram.org
-p.typekit.net
-tb-cdn.st
-nperf.com
-region1.google-analytics.com
-googletagmanager.com
-nos.pt
-sentry.nperf.com
-ws.nperf.com
-65efa6cd-a7bb-4161-896b-64e2ec5fdf88-ws.nperf.com
